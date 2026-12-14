@@ -1,0 +1,22 @@
+# Android Studio
+*.iml
+.idea/
+
+# Gradle
+.gradle/
+**/build/
+
+# Configurações locais
+local.properties
+
+# Sistema operacional
+.DS_Store
+
+# Android NDK
+.externalNativeBuild/
+.cxx/
+
+# Capturas e arquivos gerados
+captures/
+*.apk
+*.aab
