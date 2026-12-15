@@ -8,6 +8,5 @@ enum class TipoMidia {
 data class Midia(
     val id: Int,
     val titulo: String,
-    val tipo: TipoMidia,
-    val favorito: Boolean = false
+    val tipo: TipoMidia
 )
